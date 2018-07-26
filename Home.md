@@ -32,6 +32,9 @@ As a user I want to send messages
 
 ## A. Simple React Application
 
+Open points:
+  - If we go for ES6, how do we create ViewModels? 
+
 ```
 .
 ├── ./config
