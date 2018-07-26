@@ -1,5 +1,9 @@
 # Goal of this project
 
+# Functional
+
+[Functional info](functional)
+
 # Sitemap
 
 # Mocks UI
