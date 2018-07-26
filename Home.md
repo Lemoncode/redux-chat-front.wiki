@@ -18,4 +18,12 @@ As a user I want to get notified when trying to enroll a the chosen nickname is 
 
 ## Chat 
 
+As a user I want to receive the messages in the chat list
+
+As a user I want to receive updates in real time whenever anybody enters a message in the chat
+
+As a user I want to type messages
+
+As a user I want to send messages
+
 # Technical 
