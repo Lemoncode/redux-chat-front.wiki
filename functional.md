@@ -1,6 +1,16 @@
 # Sitemap
 
+![Sitemap](./img/sitemap.png)
+
 # Mocks UI
+
+Lobby:
+
+![Lobby page](./img/lobby.png)
+
+Chat:
+
+![Chat page](./img/chat.png)
 
 # User Stories
 
