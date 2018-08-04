@@ -1,3 +1,34 @@
+## Training TOC proposal
+
+a. Basic concepts
+   - ES6
+     - Spread operator.
+     - Destructuring.
+   - Immutability
+     - Defition
+     - Why
+     - Sample
+   - Redux
+     - Diagram
+     - Why 
+     - Progressive approach
+     - Basic Rules
+     - Async actions
+
+b. Samples
+
+  - Track one
+     - 00 React ES6 Basic
+     - 01 Redux ES6 Lobby
+     - 02 Redux ES6 Chat
+     - 03 Reux ES6 Selector (filter list)
+     - 04 Redux ES6 Unit testing
+  - Track two (typescript plus progressive approach), just only lobby
+     - Project pure page + viewModel
+     - Then go for API (plus model api)
+     - Finally go for Redux
+ 
+
 ## Project structure
 
 ## A. Simple React Application
