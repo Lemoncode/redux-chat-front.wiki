@@ -4,6 +4,7 @@ a. Basic concepts
    - ES6
      - Spread operator.
      - Destructuring.
+     - Currying.
    - Immutability
      - Defition
      - Why
