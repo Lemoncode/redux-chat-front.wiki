@@ -33,19 +33,33 @@ b. Samples
 ## Sample list
 
 00 ES6-basic
+
 01 Redux-inf
+
 02 action
+
 03 async-actions
+
 04 socket
+
 05 setup-jest
+
 06 test-reducer
+
 07 test-action
+
 08 test-async-action
+
 09 test-saga
+
 10 test-container
+
 11 refactor-structure
+
 12 redux-actions
+
 13 typescript
+
 
 ## Project structure
 
