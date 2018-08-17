@@ -4,11 +4,11 @@ a. Basic concepts
    - ES6
      - map.
      - assign prop var.
-     - Spread operator.
      - Destructuring.
+     - Spread operator.
      - Currying.
    - Immutability
-     - Defition
+     - Definition
      - Why
      - Sample
    - Redux
