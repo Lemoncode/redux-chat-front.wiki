@@ -2,6 +2,8 @@
 
 a. Basic concepts
    - ES6
+     - map.
+     - assign prop var.
      - Spread operator.
      - Destructuring.
      - Currying.
